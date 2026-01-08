@@ -1,0 +1,13 @@
+.env
+.git
+.gitignore
+venv/
+__pycache__/
+*.pyc
+*.db
+*.log
+.vscode/
+.idea/
+README.md
+requirements_temp.txt
+check_db.py
