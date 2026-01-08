@@ -1,0 +1,223 @@
+{
+  "companies": [
+    {
+      "name": "Aeva Health",
+      "tagline": "Proactive Health, Powered by You and AI.",
+      "description": "Aeva Health is pioneering the future of proactive and personalized healthcare through its AI-powered platform. By seamlessly integrating data from diverse sources \u2013 including wearables, electronic health records (EHRs), and genomic information \u2013 Aeva develops a holistic understanding of an individual's health profile. This comprehensive data synthesis allows for sophisticated risk assessment, identifying potential health issues before they escalate, and empowering users with actionable insights.\n\nThe platform's core strength lies in its ability to translate complex health data into personalized, easy-to-understand recommendations for lifestyle adjustments, nutrition, and exercise. Aeva Health is committed to shifting the paradigm from reactive sickness care to proactive wellness management, fostering a culture of continuous health improvement. By providing individuals with the tools and knowledge to take control of their health journey, Aeva aims to prevent chronic diseases and enhance overall longevity.\n\nBeyond individual empowerment, Aeva Health also facilitates better engagement with the healthcare system, connecting users with relevant specialists and primary care providers when needed, ensuring that personalized insights translate into effective medical interventions.",
+      "industry": "HealthTech",
+      "founded_year": 2024,
+      "employee_count": 75,
+      "headquarters": "San Francisco, USA",
+      "website_url": "https://aevahealth.com",
+      "products": [
+        {
+          "name": "Aeva Proactive Scan",
+          "description": "An AI-driven personal health assessment that continuously analyzes integrated health data to provide a dynamic risk profile and personalized preventive recommendations.",
+          "target_audience": "Health-conscious individuals, preventive care seekers, employees under corporate wellness programs.",
+          "key_features": "\u2022 Real-time data integration from wearables, smart devices, and manual inputs\n\u2022 AI-powered risk scoring for chronic diseases and lifestyle-related conditions\n\u2022 Personalized daily health nudges and weekly health reports\n\u2022 Interactive dashboard for tracking key health metrics and progress",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "Aeva Connect",
+          "description": "A secure telehealth module that facilitates seamless connection between Aeva users and qualified healthcare providers based on their personalized health insights or specific needs.",
+          "target_audience": "Aeva Health users, primary care physicians, specialists (e.g., nutritionists, cardiologists).",
+          "key_features": "\u2022 On-demand or scheduled secure video consultations\n\u2022 Intelligent matching with relevant specialists based on user health profile\n\u2022 Encrypted sharing of Aeva health data with authorized providers\n\u2022 Integrated appointment scheduling and follow-up reminders",
+          "pricing_model": "Per-consultation Fee / Premium Subscription Tier"
+        },
+        {
+          "name": "Aeva Insights for Providers",
+          "description": "A B2B platform designed for healthcare professionals, clinics, and hospitals to integrate, manage, and act upon the aggregated, anonymized, or consented patient data from Aeva's user base.",
+          "target_audience": "Healthcare providers, clinics, hospitals, corporate wellness managers.",
+          "key_features": "\u2022 Centralized dashboard for monitoring patient health trends and adherence\n\u2022 Interoperability with existing Electronic Health Record (EHR) systems\n\u2022 Secure communication channels for patient outreach and support\n\u2022 Analytics tools for population health management and early intervention strategies",
+          "pricing_model": "Enterprise License"
+        },
+        {
+          "name": "Aeva Genomics Integration",
+          "description": "An advanced add-on service that integrates and interprets genetic data, providing deeper insights into predispositions and ultra-personalized health recommendations.",
+          "target_audience": "Users interested in genetic health, individuals with family history of specific conditions, precision medicine enthusiasts.",
+          "key_features": "\u2022 Secure upload and integration of raw genetic data from major testing providers\n\u2022 AI-driven interpretation of genetic markers related to health risks and wellness\n\u2022 Personalized nutrition and exercise recommendations based on genetic profile\n\u2022 Privacy-focused data handling and user control over genetic information",
+          "pricing_model": "One-time Add-on Fee"
+        }
+      ]
+    },
+    {
+      "name": "VitaFlow Therapeutics",
+      "tagline": "Empowering Health Through Engaging Digital Therapies.",
+      "description": "VitaFlow Therapeutics is at the forefront of digital therapeutics (DTx), creating engaging, evidence-based solutions for managing chronic health conditions. Leveraging advanced behavioral science, gamification, and cutting-edge technology, VitaFlow develops clinically validated programs designed to improve patient adherence, foster healthier habits, and ultimately lead to better health outcomes. Our mission is to transform how individuals manage long-term conditions like diabetes, hypertension, and mental health challenges by making therapy accessible, engaging, and integrated into daily life.\n\nEach VitaFlow product is built upon a foundation of scientific rigor, undergoing clinical validation to ensure efficacy. The platforms are designed to be intuitive and motivating, using interactive modules, real-time feedback, and personalized pathways to keep users engaged. By addressing the psychological and behavioral aspects of chronic disease management, VitaFlow helps patients build sustainable habits that support their overall well-being.\n\nVitaFlow Therapeutics also recognizes the critical role of healthcare providers. Our solutions offer seamless integration with clinical workflows, providing clinicians with valuable insights into patient progress and adherence. This collaborative approach ensures that digital interventions complement traditional care, enhancing the patient-provider relationship and optimizing therapeutic outcomes for a healthier future.",
+      "industry": "HealthTech",
+      "founded_year": 2024,
+      "employee_count": 60,
+      "headquarters": "Boston, USA",
+      "website_url": "https://vitaflowtx.com",
+      "products": [
+        {
+          "name": "Flow-DM (Diabetes Management)",
+          "description": "A clinically validated digital therapeutic program for individuals with Type 2 Diabetes, focused on improving glucose control and fostering healthy lifestyle changes through interactive modules and personalized coaching.",
+          "target_audience": "Patients with Type 2 Diabetes, endocrinologists, primary care physicians.",
+          "key_features": "\u2022 Personalized glucose tracking and trend analysis\n\u2022 Interactive dietary guidance and meal planning tools\n\u2022 Guided exercise programs tailored to individual needs\n\u2022 Behavioral modules for stress management and medication adherence\n\u2022 Gamified progress tracking and reward system",
+          "pricing_model": "Subscription (often prescribed/covered by insurance)"
+        },
+        {
+          "name": "Flow-BP (Blood Pressure Management)",
+          "description": "An engaging digital therapeutic designed to help patients manage hypertension by promoting sustainable lifestyle modifications, medication adherence, and stress reduction techniques.",
+          "target_audience": "Patients with hypertension, cardiologists, general practitioners.",
+          "key_features": "\u2022 Real-time blood pressure monitoring and historical data visualization\n\u2022 Personalized activity plans and gentle exercise recommendations\n\u2022 Medication reminders and adherence tracking\n\u2022 Mindfulness exercises and guided relaxation techniques\n\u2022 Educational content on hypertension and its management",
+          "pricing_model": "Subscription (often prescribed/covered by insurance)"
+        },
+        {
+          "name": "Flow-MIND (Mental Wellness Support)",
+          "description": "A digital therapeutic offering evidence-based cognitive behavioral therapy (CBT) modules and mindfulness exercises for individuals experiencing mild to moderate anxiety and depression.",
+          "target_audience": "Individuals seeking mental wellness support, therapists, employee assistance programs.",
+          "key_features": "\u2022 Self-paced CBT modules focusing on thought restructuring and coping skills\n\u2022 Mood tracking and journaling features\n\u2022 Guided meditation and mindfulness audio sessions\n\u2022 Personalized pathways based on symptom severity and user progress\n\u2022 Optional secure data sharing with a therapist or clinician",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "VitaFlow Clinician Portal",
+          "description": "A comprehensive dashboard for healthcare providers to monitor patient engagement, progress, and outcomes across all VitaFlow digital therapeutic programs, facilitating collaborative care.",
+          "target_audience": "Doctors, nurses, therapists, and care coordinators who prescribe VitaFlow DTx products.",
+          "key_features": "\u2022 Real-time patient adherence and progress data across multiple programs\n\u2022 Customizable alerts for significant changes in patient metrics\n\u2022 Secure messaging and communication tools for patient interaction\n\u2022 Outcome reporting and analytics for clinical effectiveness tracking\n\u2022 Integration capabilities with existing EHR systems",
+          "pricing_model": "Enterprise License"
+        }
+      ]
+    },
+    {
+      "name": "AdaptiLearn",
+      "tagline": "Your Personalized Path to Future-Ready Skills.",
+      "description": "AdaptiLearn is at the forefront of revolutionizing personalized education through advanced AI. We aim to bridge the gap between traditional learning methods and the dynamic demands of the modern workforce by offering adaptive learning pathways tailored to individual student needs and career aspirations. Our platform continuously assesses learning styles, knowledge gaps, and skill proficiencies, providing customized content and real-time feedback.\n\nOur mission is to empower learners of all ages to achieve their full potential by providing a flexible, engaging, and highly relevant educational experience. By leveraging cutting-edge machine learning and data analytics, AdaptiLearn ensures that every learner has access to the precise resources and guidance needed to master new skills and navigate complex career landscapes with confidence. We partner with educational institutions and corporations to integrate our solutions seamlessly.",
+      "industry": "EdTech",
+      "founded_year": 2024,
+      "employee_count": 65,
+      "headquarters": "San Francisco, USA",
+      "website_url": "https://www.adaptilearn.ai",
+      "products": [
+        {
+          "name": "AdaptiPath",
+          "description": "An AI-powered adaptive learning platform that creates personalized curricula for K-12 and higher education students. It analyzes learning styles, progress, and performance to suggest optimal learning resources and activities, ensuring maximum engagement and comprehension.",
+          "target_audience": "K-12 students, University students, Lifelong learners",
+          "key_features": "\u2022 AI-driven personalized learning paths\n\u2022 Real-time performance analytics and feedback\n\u2022 Integrated content from multiple sources\n\u2022 Gamified learning modules and progress tracking",
+          "pricing_model": "Subscription (per student, institutional licenses)"
+        },
+        {
+          "name": "SkillSynth",
+          "description": "A professional development tool that uses AI to assess current skill sets, identify gaps relevant to future job markets, and recommend targeted micro-courses and certifications for upskilling or reskilling. It helps individuals stay competitive and relevant in a rapidly evolving economy.",
+          "target_audience": "Working professionals, Corporate L&D departments, Job seekers",
+          "key_features": "\u2022 AI-powered skill gap analysis and future skills mapping\n\u2022 Curated pathways to relevant online courses and certifications\n\u2022 Credentialing and digital badging integration\n\u2022 Employer-aligned skill recommendations",
+          "pricing_model": "Per-user subscription, Enterprise licenses"
+        },
+        {
+          "name": "FutureForge",
+          "description": "An interactive career exploration and planning tool that uses predictive analytics to match individual skills and interests with emerging career opportunities. It offers simulations and virtual internships to provide practical experience and insight into various industries.",
+          "target_audience": "High school students, University career centers, Young professionals",
+          "key_features": "\u2022 Personalized career path recommendations\n\u2022 Virtual career simulations and industry insights\n\u2022 Skills-to-career mapping and development roadmaps\n\u2022 Access to mentor networks and job boards",
+          "pricing_model": "Freemium (basic access), Premium subscription"
+        }
+      ]
+    },
+    {
+      "name": "EduVerse Labs",
+      "tagline": "Transforming Education Through Immersive Experiences.",
+      "description": "EduVerse Labs is pioneering the next generation of learning environments by leveraging cutting-edge virtual reality (VR), augmented reality (AR), and interactive 3D technologies. We believe that immersive experiences can significantly enhance engagement, comprehension, and retention, making complex subjects more accessible and abstract concepts tangible. Our solutions aim to break down geographical barriers and create dynamic, interactive learning spaces that captivate students and empower educators.\n\nOur focus is on developing a suite of tools that allow educators to create, deliver, and manage engaging content in virtual worlds, from interactive science labs to historical simulations and collaborative design projects. By making learning an active, experiential journey, EduVerse Labs is dedicated to fostering deeper understanding and preparing students for a future where digital literacy and critical thinking are paramount. We partner with schools, universities, and corporate training divisions.",
+      "industry": "EdTech",
+      "founded_year": 2024,
+      "employee_count": 55,
+      "headquarters": "Berlin, Germany",
+      "website_url": "https://www.eduverselabs.io",
+      "products": [
+        {
+          "name": "ImmerseClass",
+          "description": "A virtual reality platform for hosting interactive classrooms and collaborative learning sessions. Educators can lead lessons, conduct polls, and facilitate group work within custom 3D environments, complete with digital whiteboards and shared resources.",
+          "target_audience": "K-12 schools, Universities, Corporate training",
+          "key_features": "\u2022 Customizable 3D virtual classroom environments\n\u2022 Real-time collaborative tools (whiteboards, screen sharing)\n\u2022 Teacher controls for classroom management\n\u2022 Integrated assessment and attendance tracking",
+          "pricing_model": "Institutional subscription (per classroom/user)"
+        },
+        {
+          "name": "SimuLabs",
+          "description": "A collection of high-fidelity virtual and augmented reality simulations for science, engineering, and vocational training. Students can conduct experiments, dissect organisms, or operate machinery in a safe, risk-free digital environment, enhancing practical skills.",
+          "target_audience": "High school science departments, University engineering programs, Vocational schools",
+          "key_features": "\u2022 Realistic VR/AR simulations for complex experiments\n\u2022 Interactive 3D models and anatomical explorations\n\u2022 Step-by-step guided procedures and free-play modes\n\u2022 Performance tracking and safety protocol training",
+          "pricing_model": "Content pack licenses, Per-user subscription"
+        },
+        {
+          "name": "CreativAR",
+          "description": "An augmented reality toolkit that allows students to design, prototype, and visualize 3D objects and architectural models directly in their physical space using mobile devices. Ideal for design, art, and geometry education, fostering spatial reasoning.",
+          "target_audience": "Art & Design students, Architecture students, STEM education",
+          "key_features": "\u2022 Intuitive AR interface for 3D modeling and visualization\n\u2022 Collaborative design projects in shared AR spaces\n\u2022 Measurement and scaling tools for accurate prototyping\n\u2022 Integration with CAD software and 3D printers",
+          "pricing_model": "Freemium (basic features), Premium subscription"
+        },
+        {
+          "name": "EduQuest",
+          "description": "A platform for creating and deploying story-driven, gamified learning modules within immersive 3D environments. It turns lessons into adventures, complete with challenges, puzzles, and interactive narratives for various subjects, boosting engagement and retention.",
+          "target_audience": "K-8 students, Museum educators, Informal learning centers",
+          "key_features": "\u2022 Template-based creation of immersive learning quests\n\u2022 Interactive storytelling and character-driven learning\n\u2022 Built-in quizzes, puzzles, and challenges\n\u2022 Progress tracking and reward systems",
+          "pricing_model": "Content creation subscription, Per-module purchase"
+        }
+      ]
+    },
+    {
+      "name": "EcoHive Marketplace",
+      "tagline": "Curated sustainable living, delivered to your door.",
+      "description": "EcoHive Marketplace is a pioneering e-commerce platform dedicated to making sustainable living accessible and effortless. We carefully vet and curate a diverse range of eco-friendly products from ethical brands, ensuring every item meets stringent environmental and social standards. Our mission is to empower conscious consumers to make impactful choices without compromising on quality or convenience, fostering a community that values both planet and people.\n\nBeyond just selling products, EcoHive aims to educate and inspire. We provide transparent information about our brands' sustainability practices, product lifecycles, and the positive impact of each purchase. By simplifying the journey to a greener lifestyle, we help individuals reduce their ecological footprint and support businesses committed to a better future.\n\nOur platform combines a seamless shopping experience with personalized recommendations, making it easy for customers to discover products that align with their values. We're building a vibrant ecosystem where sustainability is the standard, not an exception, driving positive change one conscious purchase at a time.",
+      "industry": "E-commerce",
+      "founded_year": 2024,
+      "employee_count": 55,
+      "headquarters": "Austin, USA",
+      "website_url": "https://ecohivemarketplace.com",
+      "products": [
+        {
+          "name": "EcoHome Essentials Box",
+          "description": "A customizable monthly or quarterly subscription box delivering a curated selection of sustainable household necessities, personal care items, and lifestyle products directly to your home.",
+          "target_audience": "Environmentally-conscious individuals and families seeking convenient ways to switch to sustainable products and discover new eco-friendly brands regularly.",
+          "key_features": "\u2022 Personalized product selection based on preferences\n\u2022 Flexible delivery frequencies (monthly, quarterly)\n\u2022 Exclusively features plastic-free, cruelty-free, and ethically sourced items\n\u2022 Educational inserts on sustainable living tips and brand stories",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "Conscious Brands Collective",
+          "description": "Our core online marketplace featuring thousands of individually verified eco-friendly products from small-to-medium ethical brands across various categories, including home goods, fashion, beauty, and wellness.",
+          "target_audience": "Consumers looking for specific sustainable alternatives, wanting to support small ethical businesses, and desiring transparency in their purchasing choices.",
+          "key_features": "\u2022 Detailed sustainability badges (e.g., carbon neutral, fair trade, organic)\n\u2022 Advanced filtering by values, certifications, and product attributes\n\u2022 Direct-from-brand shipping options for reduced carbon footprint\n\u2022 Community reviews and impact metrics for each product",
+          "pricing_model": "Per-item purchase"
+        },
+        {
+          "name": "Zero-Waste Starter Kits",
+          "description": "Themed bundles of products designed to help individuals transition to a zero-waste lifestyle in specific areas, such as the kitchen, bathroom, or on-the-go. Each kit includes essential reusable and refillable items.",
+          "target_audience": "Beginners in sustainable living, individuals looking to reduce waste in specific aspects of their lives, and gift-givers seeking meaningful, eco-conscious presents.",
+          "key_features": "\u2022 Themed collections (e.g., 'Kitchen Refresh', 'Bathroom Bliss', 'On-the-Go Green')\n\u2022 High-quality, durable, and reusable products\n\u2022 Step-by-step guides and tips for maximizing zero-waste efforts\n\u2022 Discounted bundled pricing compared to individual item purchases",
+          "pricing_model": "One-time purchase"
+        }
+      ]
+    },
+    {
+      "name": "StreetCart",
+      "tagline": "Your city's best local shops, delivered to your door.",
+      "description": "StreetCart is a dynamic e-commerce and logistics platform focused on revitalizing local economies by connecting urban consumers directly with independent businesses in their neighborhoods. We offer on-demand delivery of unique goods, fresh produce, and artisanal products from local shops that typically lack extensive online presence or delivery capabilities. Our mission is to provide a convenient digital storefront for brick-and-mortar stores, enabling them to reach a broader audience and compete effectively in the digital age.\n\nWe believe in the power of local. StreetCart is built on the premise that supporting local businesses creates stronger communities, fosters unique urban character, and offers higher quality, often handcrafted or specialty goods. By handling the technology, marketing, and last-mile delivery, we empower local entrepreneurs to focus on what they do best \u2013 creating amazing products and experiences.\n\nFor consumers, StreetCart is more than just a delivery service; it's a discovery platform. It allows them to explore the hidden gems of their city, find unique gifts, source fresh, local ingredients, and contribute directly to their local economy, all from the comfort of their home with the convenience of modern e-commerce.",
+      "industry": "E-commerce",
+      "founded_year": 2024,
+      "employee_count": 60,
+      "headquarters": "London, UK",
+      "website_url": "https://streetcart.io",
+      "products": [
+        {
+          "name": "StreetCart Local Market",
+          "description": "A curated online marketplace featuring unique, non-perishable goods from independent local businesses, including handcrafted items, specialty gifts, books, artwork, and boutique fashion accessories.",
+          "target_audience": "Urban residents seeking unique local products, gifts, and a way to support local artisans and small businesses within their city, delivered conveniently.",
+          "key_features": "\u2022 Extensive catalog of products from diverse local shops\n\u2022 Geolocation-based browsing for shops near the user\n\u2022 Schedule delivery for specific time slots or immediate delivery\n\u2022 Integrated chat support to communicate with shop owners",
+          "pricing_model": "Per-item purchase with delivery fee"
+        },
+        {
+          "name": "Neighborhood Fresh Direct",
+          "description": "On-demand delivery service for fresh produce, baked goods, meats, and other perishables from local greengrocers, bakeries, butcher shops, and specialty food stores.",
+          "target_audience": "Busy urban professionals and families who prioritize fresh, high-quality local ingredients but lack the time for frequent market visits.",
+          "key_features": "\u2022 Express delivery within 60 minutes for select areas\n\u2022 Curated selection of seasonal and locally sourced fresh items\n\u2022 Real-time inventory updates from participating shops\n\u2022 Option for subscription plans for recurring grocery needs",
+          "pricing_model": "Per-item purchase with delivery fee"
+        },
+        {
+          "name": "Boutique Box Discovery",
+          "description": "A monthly themed subscription box featuring a selection of hand-picked products from different local boutiques within a specific city or neighborhood. Themes vary from 'Local Artisan Delights' to 'Urban Spa Retreat'.",
+          "target_audience": "Individuals who enjoy discovering new local businesses, appreciate curated experiences, and are looking for unique gifts or self-care items sourced locally.",
+          "key_features": "\u2022 Curated themes highlighting different aspects of local culture\n\u2022 Each box features products from 3-5 distinct local businesses\n\u2022 Includes a story card for each business and product\n\u2022 Option to purchase full-sized versions of sampled products from the marketplace",
+          "pricing_model": "Subscription"
+        }
+      ]
+    }
+  ]
+}

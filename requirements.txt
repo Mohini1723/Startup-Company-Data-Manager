@@ -1,0 +1,8 @@
+fastapi[standard]
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+google-genai
+python-dotenv
+psycopg2-binary

@@ -1,0 +1,58 @@
+services:
+  backend:
+    build: .
+    container_name: wedecode_backend
+    ports:
+      - "${API_PORT:-8000}:8000"
+    volumes:
+      - .:/app
+      - ./startup_data.json:/app/startup_data.json
+      - postgres_data:/var/lib/postgresql/data
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - DATABASE_URL=postgresql://${POSTGRES_USER:-user}:${POSTGRES_PASSWORD:-password}@db:5432/${POSTGRES_DB:-dbname}
+    restart: unless-stopped
+    networks:
+      - app_network
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:15-alpine
+    container_name: wedecode_db
+    environment:
+      - POSTGRES_USER=${POSTGRES_USER:-user}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:-password}
+      - POSTGRES_DB=${POSTGRES_DB:-dbname}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - app_network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-user} -d ${POSTGRES_DB:-dbname}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  data_generator:
+    build: .
+    container_name: wedecode_generator
+    command: python generate_data.py
+    volumes:
+      - .:/app
+      - ./startup_data.json:/app/startup_data.json
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+    networks:
+      - app_network
+    profiles:
+      - tools  # Optional profile so it doesn't always start unless requested
+
+networks:
+  app_network:
+    driver: bridge
+
+volumes:
+  postgres_data:
