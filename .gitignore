@@ -1,19 +1,15 @@
-# Environment
 .env
 venv/
 __pycache__/
 
-# IDE
 .vscode/
 .idea/
 
-# Database (local SQLite, if any)
 *.db
 
-# Temp files
+
 *.pyc
 *.log
 requirements_temp.txt
 
-# OS files
 .DS_Store

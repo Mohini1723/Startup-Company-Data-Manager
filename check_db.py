@@ -2,7 +2,6 @@
 import os
 import sys
 
-# Force the correct working directory
 project_root = "/home/mohini/Desktop/wedecode.io"
 os.chdir(project_root)
 sys.path.append(project_root)

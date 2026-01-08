@@ -48,7 +48,7 @@ services:
     networks:
       - app_network
     profiles:
-      - tools  # Optional profile so it doesn't always start unless requested
+      - tools  
 
 networks:
   app_network:
